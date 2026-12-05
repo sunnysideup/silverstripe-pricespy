@@ -8,11 +8,13 @@
 [![License](https://poser.pugx.org/sunnysideup/pricespy/license)](https://packagist.org/packages/sunnysideup/pricespy)
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/pricespy/d/monthly)](https://packagist.org/packages/sunnysideup/pricespy)
 
-## Documentation
+## TL;DR
 
-- [Developer Docs](docs/en/INDEX.md)
-- [User Guide](docs/en/userguide.md)
-- [API Docs](http://docs.ssmods.com/sunnysideup/pricespy/classes.xhtml)
+### also see google shopping field module
+
+### Test
+
+To test, go to: `https://mysite.com.nz/pricespyproducts.xml`
 
 ## Requirements
 
